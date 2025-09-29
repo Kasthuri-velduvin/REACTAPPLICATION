@@ -1,0 +1,41 @@
+/* AppStyles.css */
+
+
+.homeContainer {
+
+  color:azure;
+  font-family: sans-serif;
+  text-align: center;
+
+  background: 
+    
+    url('https://i.pinimg.com/736x/3e/03/05/3e03056292c57f9fba6675f4ad07662e.jpg') no-repeat center center fixed;
+
+  background-size: cover;
+
+  
+}
+
+
+.loginContainer {
+  text-align: center;
+  font-family: sans-serif;
+
+  background: 
+    
+    url('https://img.freepik.com/premium-photo/dream-palace-with-lively-nightfall-foundation_1247965-61844.jpg') no-repaet center center fixed;
+
+  background-size: cover;
+  
+}
+.registerContainer {
+  
+  font-family: sans-serif;
+
+  background:
+    
+    url('https://imgcdn.stablediffusionweb.com/2024/10/23/a1b8c1bc-ed69-4c6a-a7a7-6e0e0400045b.jpg') no-repeat center center fixed;
+
+  background-size: cover;
+}
+
